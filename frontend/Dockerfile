@@ -20,6 +20,6 @@ FROM development AS builder
 
 RUN npm run build
 
-FROM nginx:1.30.6-alpine
+FROM nginx:1.30.8-alpine
 
 COPY --from=builder /code/build /usr/share/nginx/html
